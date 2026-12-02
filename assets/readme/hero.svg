@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" fill="none">
+  <title>FinAssist — Mobile-First Personal Finance PWA &amp; AI Coach</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071312" />
+      <stop offset="100%" stop-color="#0D1F1D" />
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(920 200) rotate(90) scale(220 320)">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#071312" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="420" rx="24" fill="url(#bg)" />
+  <rect width="1200" height="420" rx="24" fill="url(#glow)" />
+  <rect x="1" y="1" width="1198" height="418" rx="23" stroke="#1E3A36" stroke-width="2" />
+
+  <!-- Left: Identity & Value -->
+  <g transform="translate(64, 68)">
+    <rect x="0" y="0" width="268" height="36" rx="18" fill="#0D2924" stroke="#10B981" stroke-opacity="0.6" stroke-width="1.5" />
+    <text x="134" y="24" text-anchor="middle" fill="#6EE7B7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="700">PERSONAL FINANCE PWA</text>
+
+    <text x="0" y="114" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="60" font-weight="800" letter-spacing="-1.5">FinAssist</text>
+
+    <text x="0" y="164" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="400">Accounts, budgets, subscriptions, net worth,</text>
+    <text x="0" y="194" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="400">and a Gemini AI coach powered by FastAPI + React.</text>
+
+    <g transform="translate(0, 236)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="600">
+      <rect x="0" y="0" width="152" height="38" rx="10" fill="#0D2622" stroke="#10B981" stroke-width="1.5" />
+      <text x="76" y="25" text-anchor="middle" fill="#6EE7B7">14 API Routers</text>
+
+      <rect x="166" y="0" width="144" height="38" rx="10" fill="#0D2622" stroke="#38BDF8" stroke-width="1.5" />
+      <text x="238" y="25" text-anchor="middle" fill="#7DD3FC">Offline Sync</text>
+
+      <rect x="324" y="0" width="146" height="38" rx="10" fill="#0D2622" stroke="#F59E0B" stroke-width="1.5" />
+      <text x="397" y="25" text-anchor="middle" fill="#FCD34D">Gemini Coach</text>
+    </g>
+  </g>
+
+  <!-- Right: Finance Overview Card -->
+  <g transform="translate(656, 48)">
+    <rect x="0" y="0" width="480" height="324" rx="20" fill="#0B1A18" stroke="#22443E" stroke-width="2" />
+    <text x="28" y="40" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="700">UNIFIED LEDGER &amp; AI COACH</text>
+    <line x1="0" y1="60" x2="480" y2="60" stroke="#22443E" stroke-width="1.5" />
+
+    <g transform="translate(28, 86)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18">
+      <rect x="0" y="0" width="204" height="72" rx="12" fill="#102925" stroke="#10B981" stroke-width="1.5" />
+      <text x="16" y="30" fill="#6EE7B7" font-weight="700">Accounts &amp; Cards</text>
+      <text x="16" y="56" fill="#CBD5E1">Cash · Bank · Credit</text>
+
+      <rect x="220" y="0" width="204" height="72" rx="12" fill="#102925" stroke="#38BDF8" stroke-width="1.5" />
+      <text x="236" y="30" fill="#7DD3FC" font-weight="700">Budgets &amp; Goals</text>
+      <text x="236" y="56" fill="#CBD5E1">Envelopes &amp; Alerts</text>
+
+      <rect x="0" y="88" width="204" height="72" rx="12" fill="#102925" stroke="#F59E0B" stroke-width="1.5" />
+      <text x="16" y="118" fill="#FCD34D" font-weight="700">Recurring &amp; SIPs</text>
+      <text x="16" y="144" fill="#CBD5E1">Subscriptions &amp; Debt</text>
+
+      <rect x="220" y="88" width="204" height="72" rx="12" fill="#102925" stroke="#A78BFA" stroke-width="1.5" />
+      <text x="236" y="118" fill="#C4B5FD" font-weight="700">Gemini Assistant</text>
+      <text x="236" y="144" fill="#CBD5E1">Chat log &amp; insights</text>
+    </g>
+
+    <line x1="0" y1="270" x2="480" y2="270" stroke="#22443E" stroke-width="1.5" />
+    <text x="28" y="302" fill="#6EE7B7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600">FastAPI + PostgreSQL/SQLite · React 19 PWA</text>
+  </g>
+</svg>
